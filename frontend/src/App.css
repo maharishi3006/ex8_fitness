@@ -1,0 +1,199 @@
+/* 🌟 General Styles */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: 'Poppins', sans-serif;
+  color: #e8f9fd;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  /* Center everything */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🧠 App Container */
+.app {
+  width: 85%;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  padding: 40px;
+  backdrop-filter: blur(12px);
+  text-align: center; /* Centers inner text & inputs */
+}
+
+/* ✨ Header */
+h1 {
+  font-size: 2.2rem;
+  text-align: center;
+  color: #00bfa6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+  text-shadow: 0 0 10px rgba(0, 191, 166, 0.5);
+}
+
+/* 🏋️ Section Headings */
+h2 {
+  color: #00bfa6;
+  border-bottom: 2px solid #00bfa6;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+}
+
+/* 🧩 Input Styles */
+input {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid #00bfa6;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 8px;
+  color: #e8f9fd;
+  outline: none;
+  width: 180px;
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: #a0b3b8;
+}
+
+input:focus {
+  border-color: #14ffe9;
+  box-shadow: 0 0 6px #14ffe9;
+}
+
+/* 🔘 Buttons */
+button {
+  background-color: #00bfa6;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #14ffe9;
+  color: #0f2027;
+  box-shadow: 0 0 10px #14ffe9;
+}
+
+/* 🧾 List Items */
+.item {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  margin: 12px auto;
+  padding: 12px 18px;
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #e8f9fd;
+  transition: all 0.3s ease;
+}
+
+.item:hover {
+  transform: translateY(-2px);
+  background: rgba(0, 191, 166, 0.15);
+}
+
+/* ❌ Delete Button */
+.delete-btn {
+  background: #ff5252;
+  border: none;
+  border-radius: 50%;
+  color: white;
+  font-size: 16px;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #ff1744;
+  transform: rotate(90deg);
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  body {
+    align-items: flex-start;
+    padding-top: 30px;
+  }
+
+  .app {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+body {
+  background: #111;
+  color: #e6f1f1;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-container {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 30px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.3);
+}
+
+.auth-container input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  background-color: #00bfa6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #00d4b3;
+}
+
+span {
+  color: #00ffe1;
+  cursor: pointer;
+}
+
+span:hover {
+  text-decoration: underline;
+}
+
